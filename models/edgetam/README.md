@@ -7,7 +7,7 @@ EdgeTAM ("EdgeTAM: On-Device Track Anything Model", Meta, CVPR 2025, Apache-2.0)
 |---|---|---|
 | enc.onnx | picture (1x3x1024x1024) -> features | fp32 (int8 broke the masks) |
 | attn.onnx | features + memory of earlier pictures -> features that know the object | int8 weights |
-| dec.onnx | features -> three masks, their scores, object pointers | int8 weights |
+| dec.onnx | features -> three masks, their scores, object pointers | int8 weights of MatMul only (ONNX Runtime 1.22 on the phone has no ConvInteger) |
 | mem.onnx | features + mask -> memory of this picture | fp32 (int8 was slower) |
 | tables.bin | memory time codes (7x64 float32) then memory places (512x64 float32), little-endian | |
 
