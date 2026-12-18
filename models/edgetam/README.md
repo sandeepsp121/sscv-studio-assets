@@ -1,0 +1,15 @@
+# EdgeTAM for Text behind (SSCV Spark)
+
+EdgeTAM ("EdgeTAM: On-Device Track Anything Model", Meta, CVPR 2025, Apache-2.0), weights from the Hugging Face port
+`yonigozlan/EdgeTAM-hf`, split into four fixed-shape ONNX parts so the phone runs the tracking loop itself:
+
+| file | what | precision |
+|---|---|---|
+| enc.onnx | picture (1x3x1024x1024) -> features | fp32 (int8 broke the masks) |
+| attn.onnx | features + memory of earlier pictures -> features that know the object | int8 weights |
+| dec.onnx | features -> three masks, their scores, object pointers | int8 weights |
+| mem.onnx | features + mask -> memory of this picture | fp32 (int8 was slower) |
+| tables.bin | memory time codes (7x64 float32) then memory places (512x64 float32), little-endian | |
+
+`tools/` holds the code that made them (`parts.py`, `export.py`) and the reference loop (`loop.py`) the app's Kotlin loop follows.
+On S's bus clip the loop on these files matches the Hugging Face model (IoU mean 0.995 over 120 pictures).
