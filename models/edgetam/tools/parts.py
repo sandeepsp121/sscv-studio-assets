@@ -132,3 +132,22 @@ class Pick(nn.Module):
                                               sparse_prompt_embeddings=sparse, dense_prompt_embeddings=dense,
                                               multimask_output=True, high_resolution_features=[hr0, hr1])
         return (low[0] > 0).to(torch.uint8), iou[0]
+
+
+class PickBox(nn.Module):
+    """Auto cut (S, Dec 19): one box per row of boxes (N,4: x0,y0,x1,y1 in the 1024 x 1024 picture), from the person finder; the model's one
+    mask per box (0/1, 256 x 256) and its rating."""
+    def __init__(s, m):
+        super().__init__(); s.m = m
+        s.register_buffer('ipe', m.get_image_wide_positional_embeddings().detach())
+
+    def forward(s, feat, hr0, hr1, boxes):
+        m = s.m; pe = m.prompt_encoder
+        n = boxes.shape[0]
+        sparse = pe._embed_boxes(boxes.reshape(1, n, 4))
+        dense = pe.no_mask_embed.weight.reshape(1, -1, 1, 1).expand(1, -1, 64, 64)
+        feat = feat + m.no_memory_embedding.reshape(1, -1, 1, 1)
+        low, iou, tok, score = m.mask_decoder(image_embeddings=feat, image_positional_embeddings=s.ipe,
+                                              sparse_prompt_embeddings=sparse, dense_prompt_embeddings=dense,
+                                              multimask_output=False, high_resolution_features=[hr0, hr1])
+        return (low[0, :, 0] > 0).to(torch.uint8), iou[0, :, 0]
