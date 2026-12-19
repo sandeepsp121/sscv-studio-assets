@@ -111,3 +111,24 @@ def tables():
     for g in range(SLOTS):
         a = g * TOK + 256; CK[a:a + 256] = ck; SK[a:a + 256] = sk
     return cos, sin, CK, SK
+
+
+class Pick(nn.Module):
+    """Text behind, drawing round a thing (S, Dec 19): one point per row of pts (N,2, in the 1024 x 1024 picture) on the picture's own features
+    (not the memory ones). For each point the model's three masks (0/1, 256 x 256) and their ratings."""
+    def __init__(s, m):
+        super().__init__(); s.m = m
+        s.register_buffer('ipe', m.get_image_wide_positional_embeddings().detach())
+
+    def forward(s, feat, hr0, hr1, pts):
+        m = s.m; pe = m.prompt_encoder
+        n = pts.shape[0]
+        p = pts.reshape(1, n, 1, 2)
+        lab = torch.ones(1, n, 1, dtype=torch.int64)
+        sparse = pe._embed_points(p, lab, pad=True)
+        dense = pe.no_mask_embed.weight.reshape(1, -1, 1, 1).expand(1, -1, 64, 64)
+        feat = feat + m.no_memory_embedding.reshape(1, -1, 1, 1)   # a picture with no memory, as the image model sees it
+        low, iou, tok, score = m.mask_decoder(image_embeddings=feat, image_positional_embeddings=s.ipe,
+                                              sparse_prompt_embeddings=sparse, dense_prompt_embeddings=dense,
+                                              multimask_output=True, high_resolution_features=[hr0, hr1])
+        return (low[0] > 0).to(torch.uint8), iou[0]
