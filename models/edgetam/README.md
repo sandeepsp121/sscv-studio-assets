@@ -23,3 +23,10 @@ On S's bus clip the loop on these files matches the Hugging Face model (IoU mean
 Text behind (about 0.6 of the work of 1024). The decoder's and the box part's masks come out at 256 x 256 (logits). The turning places of the picture are counted as on the 64 x 64 grid:
 place = (i + 0.5) * 64 / 48 - 0.5. Made with `tools/parts_s768.py`, `tools/export_s768.py` (`python3 export_s768.py 48 <folder>`) and `tools/export_s768_box.py`; the scripts import the first as `parts`.
 The files above (1024) stay: older versions of the app use them, and choosing a person still does.
+
+## gpu (Dec 22): the 768 parts for the phone's graphics chip (LiteRT)
+
+`gpu/enc, track, mem, box.tflite` and `gpu/codes.bin`: the same weights (Apache-2.0), kept at half precision, written so that every step runs on the chip (`tools/gparts.py`, `tools/gconv.py`,
+litert-torch 0.12). `track` is the memory attention and the decoder in one, for exactly 5 memories and 20 pointers (empty ones masked). `mem` must run at full precision: at half its answers are up
+to 17 % off. `codes.bin`: 1024 little-endian floats for the codes of a box, worked out on the processor. `tools/gpu_check.py` runs a part on a graphics chip (a software one on a computer
+without: `VK_ICD_FILENAMES=...vk_swiftshader_icd.json`) and compares it with PyTorch.
