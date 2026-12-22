@@ -16,3 +16,10 @@ EdgeTAM ("EdgeTAM: On-Device Track Anything Model", Meta, CVPR 2025, Apache-2.0)
 
 `tools/` holds the code that made them (`parts.py`, `export.py`) and the reference loop (`loop.py`) the app's Kotlin loop follows.
 On S's bus clip the loop on these files matches the Hugging Face model (IoU mean 0.995 over 120 pictures).
+
+## s768 (Dec 22): the same model on pictures of 768 x 768
+
+`s768/enc768, attn768, dec768, mem768, box768.onnx`: the same weights (`yonigozlan/EdgeTAM-hf`, Apache-2.0) exported for a 48 x 48 grid, for the follow of
+Text behind (about 0.6 of the work of 1024). The decoder's and the box part's masks come out at 256 x 256 (logits). The turning places of the picture are counted as on the 64 x 64 grid:
+place = (i + 0.5) * 64 / 48 - 0.5. Made with `tools/parts_s768.py`, `tools/export_s768.py` (`python3 export_s768.py 48 <folder>`) and `tools/export_s768_box.py`; the scripts import the first as `parts`.
+The files above (1024) stay: older versions of the app use them, and choosing a person still does.
