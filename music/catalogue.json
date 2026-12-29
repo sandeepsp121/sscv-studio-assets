@@ -1,6 +1,702 @@
 {
  "tracks": [
   {
+   "id": "s_open_highway",
+   "name": "Open Highway",
+   "mood": "Travel",
+   "file": "music/s_open_highway.ogg",
+   "sec": 44,
+   "bpm": 104,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_first_light",
+   "name": "First Light",
+   "mood": "Cinematic",
+   "file": "music/s_first_light.ogg",
+   "sec": 53,
+   "bpm": 71,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_mehendi_evening",
+   "name": "Mehendi Evening",
+   "mood": "Wedding",
+   "file": "music/s_mehendi_evening.ogg",
+   "sec": 43,
+   "bpm": 109,
+   "regions": [
+    "IN"
+   ],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_diya_parade",
+   "name": "Diya Parade",
+   "mood": "Festive",
+   "file": "music/s_diya_parade.ogg",
+   "sec": 37,
+   "bpm": 125,
+   "regions": [
+    "IN"
+   ],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_temple_bells",
+   "name": "Temple Bells",
+   "mood": "Devotional",
+   "file": "music/s_temple_bells.ogg",
+   "sec": 56,
+   "bpm": 66,
+   "regions": [
+    "IN"
+   ],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_start_line",
+   "name": "Start Line",
+   "mood": "Motivation",
+   "file": "music/s_start_line.ogg",
+   "sec": 44,
+   "bpm": 128,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_clear_plan",
+   "name": "Clear Plan",
+   "mood": "Business",
+   "file": "music/s_clear_plan.ogg",
+   "sec": 43,
+   "bpm": 108,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_mango_day",
+   "name": "Mango Day",
+   "mood": "Happy",
+   "file": "music/s_mango_day.ogg",
+   "sec": 39,
+   "bpm": 118,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_rainy_notes",
+   "name": "Rainy Notes",
+   "mood": "Lo-fi",
+   "file": "music/s_rainy_notes.ogg",
+   "sec": 45,
+   "bpm": 82,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_old_letters",
+   "name": "Old Letters",
+   "mood": "Emotional",
+   "file": "music/s_old_letters.ogg",
+   "sec": 54,
+   "bpm": 67,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_gully_walk",
+   "name": "Gully Walk",
+   "mood": "Hip-hop",
+   "file": "music/s_gully_walk.ogg",
+   "sec": 40,
+   "bpm": 93,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_tiny_parade",
+   "name": "Tiny Parade",
+   "mood": "Kids",
+   "file": "music/s_tiny_parade.ogg",
+   "sec": 42,
+   "bpm": 110,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_final_over",
+   "name": "Final Over",
+   "mood": "Sports",
+   "file": "music/s_final_over.ogg",
+   "sec": 43,
+   "bpm": 131,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_neon_drive",
+   "name": "Neon Drive",
+   "mood": "Synthwave",
+   "file": "music/s_neon_drive.ogg",
+   "sec": 46,
+   "bpm": 100,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_hill_station",
+   "name": "Hill Station",
+   "mood": "Travel",
+   "file": "music/s_hill_station.ogg",
+   "sec": 40,
+   "bpm": 115,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_the_long_way",
+   "name": "The Long Way",
+   "mood": "Cinematic",
+   "file": "music/s_the_long_way.ogg",
+   "sec": 50,
+   "bpm": 74,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_phoolon_ki_raat",
+   "name": "Phoolon Ki Raat",
+   "mood": "Wedding",
+   "file": "music/s_phoolon_ki_raat.ogg",
+   "sec": 42,
+   "bpm": 113,
+   "regions": [
+    "IN"
+   ],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_holi_splash",
+   "name": "Holi Splash",
+   "mood": "Festive",
+   "file": "music/s_holi_splash.ogg",
+   "sec": 40,
+   "bpm": 117,
+   "regions": [
+    "IN"
+   ],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_quiet_prayer",
+   "name": "Quiet Prayer",
+   "mood": "Devotional",
+   "file": "music/s_quiet_prayer.ogg",
+   "sec": 59,
+   "bpm": 64,
+   "regions": [
+    "IN"
+   ],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_one_more_step",
+   "name": "One More Step",
+   "mood": "Motivation",
+   "file": "music/s_one_more_step.ogg",
+   "sec": 37,
+   "bpm": 127,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_growth_chart",
+   "name": "Growth Chart",
+   "mood": "Business",
+   "file": "music/s_growth_chart.ogg",
+   "sec": 46,
+   "bpm": 100,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_bubble_pop",
+   "name": "Bubble Pop",
+   "mood": "Happy",
+   "file": "music/s_bubble_pop.ogg",
+   "sec": 37,
+   "bpm": 123,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_chai_break",
+   "name": "Chai Break",
+   "mood": "Lo-fi",
+   "file": "music/s_chai_break.ogg",
+   "sec": 52,
+   "bpm": 72,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_empty_platform",
+   "name": "Empty Platform",
+   "mood": "Emotional",
+   "file": "music/s_empty_platform.ogg",
+   "sec": 56,
+   "bpm": 65,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_brick_lane",
+   "name": "Brick Lane",
+   "mood": "Hip-hop",
+   "file": "music/s_brick_lane.ogg",
+   "sec": 40,
+   "bpm": 92,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_crayon_box",
+   "name": "Crayon Box",
+   "mood": "Kids",
+   "file": "music/s_crayon_box.ogg",
+   "sec": 40,
+   "bpm": 114,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_full_sprint",
+   "name": "Full Sprint",
+   "mood": "Sports",
+   "file": "music/s_full_sprint.ogg",
+   "sec": 37,
+   "bpm": 126,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_night_grid",
+   "name": "Night Grid",
+   "mood": "Synthwave",
+   "file": "music/s_night_grid.ogg",
+   "sec": 39,
+   "bpm": 94,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_blue_passport",
+   "name": "Blue Passport",
+   "mood": "Travel",
+   "file": "music/s_blue_passport.ogg",
+   "sec": 43,
+   "bpm": 106,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_horizon_line",
+   "name": "Horizon Line",
+   "mood": "Cinematic",
+   "file": "music/s_horizon_line.ogg",
+   "sec": 56,
+   "bpm": 66,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_saat_phere",
+   "name": "Saat Phere",
+   "mood": "Wedding",
+   "file": "music/s_saat_phere.ogg",
+   "sec": 40,
+   "bpm": 119,
+   "regions": [
+    "IN"
+   ],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_mela_lights",
+   "name": "Mela Lights",
+   "mood": "Festive",
+   "file": "music/s_mela_lights.ogg",
+   "sec": 40,
+   "bpm": 115,
+   "regions": [
+    "IN"
+   ],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_river_ghat",
+   "name": "River Ghat",
+   "mood": "Devotional",
+   "file": "music/s_river_ghat.ogg",
+   "sec": 53,
+   "bpm": 70,
+   "regions": [
+    "IN"
+   ],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_climb",
+   "name": "Climb",
+   "mood": "Motivation",
+   "file": "music/s_climb.ogg",
+   "sec": 39,
+   "bpm": 119,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_fresh_desk",
+   "name": "Fresh Desk",
+   "mood": "Business",
+   "file": "music/s_fresh_desk.ogg",
+   "sec": 46,
+   "bpm": 100,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_sunny_side",
+   "name": "Sunny Side",
+   "mood": "Happy",
+   "file": "music/s_sunny_side.ogg",
+   "sec": 40,
+   "bpm": 115,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_late_page",
+   "name": "Late Page",
+   "mood": "Lo-fi",
+   "file": "music/s_late_page.ogg",
+   "sec": 43,
+   "bpm": 88,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_held_breath",
+   "name": "Held Breath",
+   "mood": "Emotional",
+   "file": "music/s_held_breath.ogg",
+   "sec": 60,
+   "bpm": 60,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_low_ride",
+   "name": "Low Ride",
+   "mood": "Hip-hop",
+   "file": "music/s_low_ride.ogg",
+   "sec": 39,
+   "bpm": 95,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_puppy_steps",
+   "name": "Puppy Steps",
+   "mood": "Kids",
+   "file": "music/s_puppy_steps.ogg",
+   "sec": 44,
+   "bpm": 104,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_kick_off",
+   "name": "Kick Off",
+   "mood": "Sports",
+   "file": "music/s_kick_off.ogg",
+   "sec": 43,
+   "bpm": 133,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_chrome_sunset",
+   "name": "Chrome Sunset",
+   "mood": "Synthwave",
+   "file": "music/s_chrome_sunset.ogg",
+   "sec": 46,
+   "bpm": 101,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_window_seat",
+   "name": "Window Seat",
+   "mood": "Travel",
+   "file": "music/s_window_seat.ogg",
+   "sec": 44,
+   "bpm": 104,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_last_signal",
+   "name": "Last Signal",
+   "mood": "Cinematic",
+   "file": "music/s_last_signal.ogg",
+   "sec": 51,
+   "bpm": 74,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_baraat_arrives",
+   "name": "Baraat Arrives",
+   "mood": "Wedding",
+   "file": "music/s_baraat_arrives.ogg",
+   "sec": 40,
+   "bpm": 119,
+   "regions": [
+    "IN"
+   ],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_navratri_spin",
+   "name": "Navratri Spin",
+   "mood": "Festive",
+   "file": "music/s_navratri_spin.ogg",
+   "sec": 44,
+   "bpm": 128,
+   "regions": [
+    "IN"
+   ],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_tulsi_morning",
+   "name": "Tulsi Morning",
+   "mood": "Devotional",
+   "file": "music/s_tulsi_morning.ogg",
+   "sec": 55,
+   "bpm": 68,
+   "regions": [
+    "IN"
+   ],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_no_ceiling",
+   "name": "No Ceiling",
+   "mood": "Motivation",
+   "file": "music/s_no_ceiling.ogg",
+   "sec": 38,
+   "bpm": 124,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_new_launch",
+   "name": "New Launch",
+   "mood": "Business",
+   "file": "music/s_new_launch.ogg",
+   "sec": 47,
+   "bpm": 99,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_skip_and_jump",
+   "name": "Skip And Jump",
+   "mood": "Happy",
+   "file": "music/s_skip_and_jump.ogg",
+   "sec": 38,
+   "bpm": 121,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_soft_static",
+   "name": "Soft Static",
+   "mood": "Lo-fi",
+   "file": "music/s_soft_static.ogg",
+   "sec": 47,
+   "bpm": 79,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_paper_boat",
+   "name": "Paper Boat",
+   "mood": "Emotional",
+   "file": "music/s_paper_boat.ogg",
+   "sec": 54,
+   "bpm": 67,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_chalk_lines",
+   "name": "Chalk Lines",
+   "mood": "Hip-hop",
+   "file": "music/s_chalk_lines.ogg",
+   "sec": 39,
+   "bpm": 94,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_balloon_ride",
+   "name": "Balloon Ride",
+   "mood": "Kids",
+   "file": "music/s_balloon_ride.ogg",
+   "sec": 41,
+   "bpm": 110,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_power_play",
+   "name": "Power Play",
+   "mood": "Sports",
+   "file": "music/s_power_play.ogg",
+   "sec": 37,
+   "bpm": 126,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
+   "id": "s_arcade_sky",
+   "name": "Arcade Sky",
+   "mood": "Synthwave",
+   "file": "music/s_arcade_sky.ogg",
+   "sec": 45,
+   "bpm": 104,
+   "regions": [],
+   "trend": 0,
+   "by": "SSCV Studio",
+   "license": "CC0"
+  },
+  {
    "id": "desi_trap",
    "name": "Desi Trap",
    "mood": "Trap",
